@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    width: 100vw;
+   
+}
+
+header .con-nav {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+     gap: 500px;
+}
+
+header .con-nav .nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header .con-nav .nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:10px;
+    
+}
+
+header .con-nav .nav ul li{
+    list-style: none;
+    padding: 20px;
+    font-size: 20px;
+}
+
+header .con-in {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 10px;
+}
+ 
+header .con-in input{
+    height: 50px;
+    width: 300px;
+    border-radius: 5px;
+    font-size: 20px;
+    padding: 0px 0px 0px 10px;
+ 
+
+}
+
+header .con-in input::placeholder{
+    padding: 20px;
+    font-size: 15px;
+}
+
+header .con-in input:hover{
+    background-color: rgb(244, 238, 230);
+}
+
+header .con-in .btn{
+    height: 45px;
+    width: 70px;
+   border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: green;
+    color: white;
+
+}
+
+header .con-in .btnn{
+    background-color: white;
+    color: black;
+}
+
+
+header .con-in .btnn:hover{
+    background-color: green;
+    color: white;
+}
+
+
+
+
+
+
+
+
